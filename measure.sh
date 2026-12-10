@@ -27,7 +27,9 @@ for _ in $(seq 1 20); do
   sleep 1
 done
 if kill -0 $ff_pid 2>/dev/null; then
-  kill $ff_pid
+  # a stuck avfoundation capture can ignore SIGTERM and keep the camera on
+  kill $ff_pid; sleep 1
+  kill -0 $ff_pid 2>/dev/null && kill -9 $ff_pid
   echo "camera capture timed out; check camera permission for your terminal" >&2
 fi
 wait $als_pid
