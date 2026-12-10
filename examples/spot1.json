@@ -1,0 +1,70 @@
+{
+ "label": "spot1",
+ "als_lux_mean": 226.1,
+ "als_lux_min": 226.0,
+ "als_lux_max": 227.0,
+ "cam_mean_luma": 111.6,
+ "cam_median_luma": 114.3,
+ "clipped_pct": 0.479,
+ "clipped_pct_upper_half": 0.699,
+ "contrast_p995_over_median": 5.0,
+ "n_light_sources": 5,
+ "light_sources": [
+  {
+   "area_px": 7872,
+   "cx": 124,
+   "cy": 797,
+   "box": [
+    0,
+    784,
+    264,
+    816
+   ]
+  },
+  {
+   "area_px": 2688,
+   "cx": 94,
+   "cy": 1072,
+   "box": [
+    0,
+    1064,
+    192,
+    1084
+   ]
+  },
+  {
+   "area_px": 992,
+   "cx": 84,
+   "cy": 1180,
+   "box": [
+    32,
+    1176,
+    132,
+    1188
+   ]
+  },
+  {
+   "area_px": 576,
+   "cx": 206,
+   "cy": 390,
+   "box": [
+    192,
+    380,
+    224,
+    404
+   ]
+  },
+  {
+   "area_px": 192,
+   "cx": 190,
+   "cy": 406,
+   "box": [
+    180,
+    404,
+    208,
+    412
+   ]
+  }
+ ],
+ "glare_index_rel": 3.47
+}

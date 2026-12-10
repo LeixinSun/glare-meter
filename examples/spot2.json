@@ -1,0 +1,37 @@
+{
+ "label": "spot2",
+ "als_lux_mean": 71.6,
+ "als_lux_min": 71.0,
+ "als_lux_max": 72.0,
+ "cam_mean_luma": 110.1,
+ "cam_median_luma": 124.4,
+ "clipped_pct": 0.083,
+ "clipped_pct_upper_half": 0.166,
+ "contrast_p995_over_median": 3.3,
+ "n_light_sources": 2,
+ "light_sources": [
+  {
+   "area_px": 2000,
+   "cx": 204,
+   "cy": 588,
+   "box": [
+    148,
+    576,
+    264,
+    604
+   ]
+  },
+  {
+   "area_px": 224,
+   "cx": 210,
+   "cy": 568,
+   "box": [
+    184,
+    568,
+    240,
+    572
+   ]
+  }
+ ],
+ "glare_index_rel": 0.52
+}
